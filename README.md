@@ -32,20 +32,16 @@ A queue of 40 "Open" tickets looks the same whether every customer is calm or ev
 ---
 
 ### Pulse Dashboard
-![Pulse Dashboard](<img width="865" height="439" alt="image" src="https://github.com/user-attachments/assets/f09bf432-389e-471a-b9fd-4e4687dfb214" />
-)
+<img width="865" height="439" alt="image" src="https://github.com/user-attachments/assets/f09bf432-389e-471a-b9fd-4e4687dfb214" />
 
 ### Escalation Note Builder
-![Escalation Builder](<img width="863" height="434" alt="image" src="https://github.com/user-attachments/assets/0faddf9e-f1e3-405c-9b20-d914e768f9e5" />
-)
+<img width="863" height="434" alt="image" src="https://github.com/user-attachments/assets/0faddf9e-f1e3-405c-9b20-d914e768f9e5" />
 
 ### Customer Health Panel
-![Customer Health Panel](<img width="863" height="467" alt="image" src="https://github.com/user-attachments/assets/fc6d1908-cdc5-4cdc-a870-6afb829cbaf5" />
-)
+<img width="863" height="467" alt="image" src="https://github.com/user-attachments/assets/fc6d1908-cdc5-4cdc-a870-6afb829cbaf5" />
 
 ### Pattern Spotter
-![Pattern Spotter] (<img width="861" height="473" alt="image" src="https://github.com/user-attachments/assets/91e5a74b-df95-45e7-a7c8-658dc1ce9b87" />
-)
+<img width="861" height="473" alt="image" src="https://github.com/user-attachments/assets/91e5a74b-df95-45e7-a7c8-658dc1ce9b87" />
 
 ---
 
