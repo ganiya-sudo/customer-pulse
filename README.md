@@ -7,8 +7,7 @@ Built to showcase how a Customer Experience Specialist thinks about support heal
 
 
 <p align="center">
-  <img src="assets/customer-pulse-banner.png" alt="Customer Pulse Banner" width="100%" />
-</p>
+<img width="1920" height="1080" alt="customer-pulse-banner" src="https://github.com/user-attachments/assets/15f9b69e-efdf-41b4-b661-3c76f5b45e9d" /></p>
 
 <h1 align="center">Customer Pulse</h1>
 
